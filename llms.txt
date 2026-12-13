@@ -1,0 +1,49 @@
+# Tessel
+
+> Demo project: Tessel, a fictional online school with live mentors, cohorts of 14 and six courses in UI design, UX research and front-end development. From $790.
+
+## About
+
+Online school for interface design, UX research and front-end development. Live mentors, cohorts of 14, written feedback on every project. Demo project, fictional school.
+
+- Location: 22 Canal Street, Manchester, United Kingdom
+- Area served: Worldwide, online
+
+## Services and prices
+
+- UI Design Foundations: Layout, type, colour and components, ending in a six-screen app and a case study. — 1,490 USD
+- UX Research and Product Thinking: Interviews, surveys, synthesis and usability tests. You finish with a research report you can show. — 1,190 USD
+- Front-End Foundations: HTML, CSS and JavaScript from zero. Four small sites, each reviewed line by line. — 1,690 USD
+- React for Designers: Components, state and data in React, for people who already know HTML, CSS and some JavaScript. — 1,390 USD
+- Product Design Career Switch: Our longest course: research, interface design, teamwork and two portfolio case studies. — 2,890 USD
+- Design Systems Workshop: Audit your own product, define tokens and components, write the rules and plan the rollout. — 790 USD
+
+## Contact
+
+- Email: hello@tessel.example
+- Phone: +44 161 496 0142
+- Address: 22 Canal Street, Manchester, United Kingdom
+
+## Pages
+
+- [Home](https://souwerop-lab.github.io/tessel/): Tessel: online school for UI/UX design and front-end code
+- [About and contact | Tessel](https://souwerop-lab.github.io/tessel/about.html)
+- [Product Design Career Switch | Tessel](https://souwerop-lab.github.io/tessel/career-switch.html)
+- [Courses | Tessel](https://souwerop-lab.github.io/tessel/courses.html)
+- [Design Systems Workshop | Tessel](https://souwerop-lab.github.io/tessel/design-systems.html)
+- [Enroll in a cohort | Tessel](https://souwerop-lab.github.io/tessel/enroll.html)
+- [Free trial lesson | Tessel](https://souwerop-lab.github.io/tessel/free-lesson.html)
+- [Front-End Foundations | Tessel](https://souwerop-lab.github.io/tessel/frontend.html)
+- [Mentors | Tessel](https://souwerop-lab.github.io/tessel/mentors.html)
+- [Pricing | Tessel](https://souwerop-lab.github.io/tessel/pricing.html)
+- [Privacy policy | Tessel](https://souwerop-lab.github.io/tessel/privacy.html)
+- [React for Designers | Tessel](https://souwerop-lab.github.io/tessel/react.html)
+- [Student work | Tessel](https://souwerop-lab.github.io/tessel/student-work.html)
+- [UI Design Foundations | Tessel](https://souwerop-lab.github.io/tessel/ui-design.html)
+- [UX Research and Product Thinking | Tessel](https://souwerop-lab.github.io/tessel/ux-research.html)
+
+## FAQ
+
+- Do I need any experience? No for Foundations courses, Research and the Career Switch. React for Designers and the Design Systems Workshop expect prior work, and each course page says what you need.
+- How much time does a course take each week? Between 5 and 8 hours depending on the course: one live session of 90 minutes, plus project work you can do whenever suits you. Every session is recorded.
+- What if I miss a live session? Watch the recording and send your questions in the cohort channel. Your mentor answers within one working day. You can also join the next cohort’s session for the same week.
